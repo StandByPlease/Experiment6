@@ -1,0 +1,90 @@
+/* Simple plain CSS to replace Tailwind usage for this demo */
+
+:root {
+  --bg: #f3f4f6; /* light gray */
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --primary: #4f46e5; /* indigo */
+  --primary-600: #4338ca;
+  --danger: #dc2626;
+  --success: #16a34a;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: var(--card);
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.title {
+  margin: 0 0 12px 0;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 14px; color: var(--muted); }
+.input {
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.input:focus { outline: 2px solid rgba(79,70,229,0.12); border-color: var(--primary-600); }
+
+.muted { color: var(--muted); font-size: 13px; text-align: center; }
+.error { color: var(--danger); font-size: 14px; }
+.success { color: var(--success); font-size: 14px; }
+
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-600); }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-green { background: var(--success); color: #fff; }
+
+.small-center { text-align: center; margin-top: 6px; }
+.link { color: var(--primary); text-decoration: none; font-weight: 600; }
+.link:hover { color: var(--primary-600); }
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .card { padding: 18px; }
+}
